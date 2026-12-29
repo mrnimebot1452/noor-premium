@@ -1,0 +1,372 @@
+[
+ {
+  "bn": "প্রথম অংশ",
+  "en": "Top of the page",
+  "items": [
+   {
+    "k": "name",
+    "bn": "নূর প্রিমিয়াম",
+    "en": "Noor Premium"
+   },
+   {
+    "k": "nav.again",
+    "bn": "আমার কোড খুঁজি",
+    "en": "Find my code"
+   },
+   {
+    "k": "top.title",
+    "bn": "নূরকে সাজান নিজের মতো",
+    "en": "Make Noor your own"
+   },
+   {
+    "k": "top.say",
+    "bn": "নতুন আকাশ, নতুন রং, নতুন আইকন আর নিজের একটা ব্যাজ। এখান থেকে কিনুন, একটা কোড পাবেন, সেটা অ্যাপে বসালেই চালু।",
+    "en": "New skies, new colours, new icons and your own badge. Buy it here, get a code, and type the code into the app."
+   },
+   {
+    "k": "top.button",
+    "bn": "প্যাকেজ বেছে নিন",
+    "en": "Choose a plan"
+   }
+  ]
+ },
+ {
+  "bn": "কেনার অংশ",
+  "en": "Buying",
+  "items": [
+   {
+    "k": "step.1",
+    "bn": "প্যাকেজ",
+    "en": "Plan"
+   },
+   {
+    "k": "step.2",
+    "bn": "টাকা পাঠান",
+    "en": "Send money"
+   },
+   {
+    "k": "step.3",
+    "bn": "TrxID দিন",
+    "en": "TrxID"
+   },
+   {
+    "k": "step.4",
+    "bn": "কোড নিন",
+    "en": "Your code"
+   },
+   {
+    "k": "buy.title",
+    "bn": "কত দিনের জন্য নেবেন?",
+    "en": "For how long?"
+   },
+   {
+    "k": "buy.say",
+    "bn": "একবারই টাকা দেবেন। মেয়াদ শেষে নিজে থেকে আর কাটবে না।",
+    "en": "You pay once. Nothing is charged again by itself."
+   },
+   {
+    "k": "pay.number",
+    "bn": "এই নাম্বারে",
+    "en": "To this number"
+   },
+   {
+    "k": "pay.amount",
+    "bn": "ঠিক এত টাকা",
+    "en": "Exactly this much"
+   },
+   {
+    "k": "pay.exact",
+    "bn": "টাকার পরিমাণ একটুও কম-বেশি করবেন না, তাহলে নিজে থেকে মিলবে না।",
+    "en": "Please send the exact amount. Otherwise it cannot be matched by itself."
+   },
+   {
+    "k": "back",
+    "bn": "ফিরে যাই",
+    "en": "Back"
+   },
+   {
+    "k": "pay.sent",
+    "bn": "টাকা পাঠিয়েছি",
+    "en": "I have sent it"
+   },
+   {
+    "k": "proof.title",
+    "bn": "টাকাটা যে আপনার, মিলিয়ে নিই",
+    "en": "Let us match the money to you"
+   },
+   {
+    "k": "proof.trx",
+    "bn": "TrxID, অথবা পুরো SMS",
+    "en": "TrxID, or the whole SMS"
+   },
+   {
+    "k": "proof.sender",
+    "bn": "যে নাম্বার থেকে টাকা পাঠিয়েছেন",
+    "en": "The number you sent it from"
+   },
+   {
+    "k": "proof.hint",
+    "bn": "নাম্বারটা শুধু টাকা মেলানোর জন্য লাগে।",
+    "en": "We use the number only to match the payment."
+   },
+   {
+    "k": "back2",
+    "bn": "ফিরে যাই",
+    "en": "Back"
+   },
+   {
+    "k": "proof.send",
+    "bn": "আমার কোড দিন",
+    "en": "Get my code"
+   },
+   {
+    "k": "wait.title",
+    "bn": "টাকার SMS আসার অপেক্ষায়",
+    "en": "Waiting for the payment SMS"
+   },
+   {
+    "k": "wait.say",
+    "bn": "সাধারণত এক মিনিটের মতো লাগে। কোডটা এখানেই ভেসে উঠবে। পাতাটা বন্ধ হয়ে গেলেও ভয় নেই, পরে এলে এখানেই পাবেন।",
+    "en": "It usually takes about a minute. Your code will appear right here. You may close this page: come back later and it will still be here."
+   },
+   {
+    "k": "wait.fix",
+    "bn": "ভুল লিখেছি, ঠিক করব",
+    "en": "I wrote something wrong"
+   },
+   {
+    "k": "wait.look",
+    "bn": "আবার দেখুন",
+    "en": "Look again"
+   },
+   {
+    "k": "done.title",
+    "bn": "আলহামদুলিল্লাহ, এই নিন আপনার কোড",
+    "en": "Alhamdulillah, here is your code"
+   },
+   {
+    "k": "use.1",
+    "bn": "নূর অ্যাপ খুলে “প্রিমিয়াম” পাতায় যান।",
+    "en": "Open the Noor app and go to Premium."
+   },
+   {
+    "k": "use.2",
+    "bn": "“রিডিম কোড আছে?” লেখাটায় চাপুন।",
+    "en": "Tap “Have a redeem code?”."
+   },
+   {
+    "k": "use.3",
+    "bn": "কোডটা বসিয়ে “চালু করুন” চাপুন।",
+    "en": "Type the code and press Redeem."
+   },
+   {
+    "k": "done.once",
+    "bn": "কোডটা একবারই চলবে, একটা অ্যাকাউন্টে। ব্যবহার করার আগে কাউকে দেখাবেন না।",
+    "en": "The code works once, for one account. Do not show it to anyone else until you have used it."
+   },
+   {
+    "k": "done.more",
+    "bn": "আরেকটা কিনব",
+    "en": "Buy another"
+   },
+   {
+    "k": "done.open",
+    "bn": "অ্যাপে চালু করুন",
+    "en": "Use it in the app"
+   }
+  ]
+ },
+ {
+  "bn": "যা যা পাবেন",
+  "en": "What you get",
+  "items": [
+   {
+    "k": "gift.title",
+    "bn": "যা যা পাবেন",
+    "en": "What you get"
+   },
+   {
+    "k": "gift.1",
+    "bn": "দশটা ব্যাজ, পছন্দেরটা আপনার",
+    "en": "Ten badges, choose your own"
+   },
+   {
+    "k": "gift.1b",
+    "bn": "কমিউনিটিতে নামের পাশে থাকবে, ছবির চারপাশে সোনালি রিংও।",
+    "en": "It stands beside your name in the community, with a golden ring around your picture."
+   },
+   {
+    "k": "gift.2",
+    "bn": "আরও এগারোটা থিম",
+    "en": "Eleven more themes"
+   },
+   {
+    "k": "gift.2b",
+    "bn": "নিজের পছন্দের রংও বসাতে পারবেন।",
+    "en": "Or pick any colour you like."
+   },
+   {
+    "k": "gift.3",
+    "bn": "আরও পাঁচটা অ্যাপ আইকন",
+    "en": "Five more app icons"
+   },
+   {
+    "k": "gift.3b",
+    "bn": "লণ্ঠন, কাবা, সবুজ গম্বুজ, আরও আছে।",
+    "en": "Lantern, Kaaba, green dome and more."
+   },
+   {
+    "k": "gift.4",
+    "bn": "হোমের সব আকাশ",
+    "en": "Every sky on Home"
+   },
+   {
+    "k": "gift.4b",
+    "bn": "সময় আর ঋতুর সাথে নিজেই বদলায়।",
+    "en": "They change with the hour and the season."
+   },
+   {
+    "k": "gift.5",
+    "bn": "প্রতি ওয়াক্তে আলাদা সাউন্ড",
+    "en": "A sound for each prayer"
+   },
+   {
+    "k": "gift.5b",
+    "bn": "নিজের পছন্দের আজানও দিতে পারবেন।",
+    "en": "Even your own adhan."
+   },
+   {
+    "k": "gift.6",
+    "bn": "মাস ও বছরের রিপোর্ট",
+    "en": "Month and year reports"
+   },
+   {
+    "k": "gift.6b",
+    "bn": "কোন ওয়াক্তে পিছিয়ে, এক নজরে দেখুন।",
+    "en": "See which prayer needs more care."
+   },
+   {
+    "k": "gift.7",
+    "bn": "এক পোস্টে চারটা ছবি",
+    "en": "Four photos in a post"
+   },
+   {
+    "k": "gift.7b",
+    "bn": "আর অনেক বড় লেখা।",
+    "en": "And much longer writing."
+   },
+   {
+    "k": "gift.8",
+    "bn": "বিশেষ শেয়ার কার্ড",
+    "en": "Special share cards"
+   },
+   {
+    "k": "gift.8b",
+    "bn": "মসজিদের নামসহ মাসের পোস্টারও।",
+    "en": "With month posters for your mosque."
+   },
+   {
+    "k": "gift.free",
+    "bn": "নামাজের সময়, অ্যালার্ম, কুরআন, দোয়া, তাসবিহ আর কিবলা সবসময় সবার জন্য ফ্রি।",
+    "en": "Prayer times, alarms, the Quran, duas, tasbih and Qibla stay free for everyone, always."
+   }
+  ]
+ },
+ {
+  "bn": "কোড ফিরে পাওয়া",
+  "en": "Find a code again",
+  "items": [
+   {
+    "k": "again.title",
+    "bn": "কোড হারিয়ে ফেলেছেন?",
+    "en": "Lost your code?"
+   },
+   {
+    "k": "again.say",
+    "bn": "যে টাকা পাঠিয়েছিলেন তার TrxID আর আপনার নাম্বারটা দিন। আগের কোডটাই আবার দেখাব।",
+    "en": "Give the TrxID of your payment and the number you sent it from. You will see the same code again."
+   },
+   {
+    "k": "again.trx",
+    "bn": "TrxID",
+    "en": "TrxID"
+   },
+   {
+    "k": "again.sender",
+    "bn": "যে নাম্বার থেকে পাঠিয়েছিলেন",
+    "en": "The number you sent it from"
+   },
+   {
+    "k": "again.button",
+    "bn": "কোডটা খুঁজে দিন",
+    "en": "Find my code"
+   }
+  ]
+ },
+ {
+  "bn": "প্রশ্ন",
+  "en": "Questions",
+  "items": [
+   {
+    "k": "ask.title",
+    "bn": "কেনার আগে জেনে নিন",
+    "en": "Before you buy"
+   },
+   {
+    "k": "ask.1",
+    "bn": "কোড কতক্ষণে পাব?",
+    "en": "When do I get the code?"
+   },
+   {
+    "k": "ask.1b",
+    "bn": "TrxID দেওয়ার পর সাধারণত এক-দুই মিনিটেই। টাকার পরিমাণ বা নাম্বার না মিললে আমরা নিজেরা দেখে মিলিয়ে দিই, তখন একটু সময় লাগে।",
+    "en": "Usually within a minute or two of giving the TrxID. If the amount or the number does not match, we look at it by hand, and then it takes a little longer."
+   },
+   {
+    "k": "ask.2",
+    "bn": "অন্য কাউকে উপহার দেওয়া যাবে?",
+    "en": "Can I give it to someone else?"
+   },
+   {
+    "k": "ask.2b",
+    "bn": "যাবে। কিনে কোডটা তাকে পাঠিয়ে দিন। যে আগে বসাবে, প্রিমিয়াম তার অ্যাকাউন্টেই চালু হবে।",
+    "en": "Yes. Buy it and send them the code. Whoever types it first gets Premium."
+   },
+   {
+    "k": "ask.3",
+    "bn": "আগে থেকেই প্রিমিয়াম আছে, দিন নষ্ট হবে?",
+    "en": "I already have Premium. Will I lose days?"
+   },
+   {
+    "k": "ask.3b",
+    "bn": "না। যত দিন বাকি আছে, নতুন দিনগুলো তার সাথে যোগ হবে।",
+    "en": "No. The new days are added to what you have left."
+   },
+   {
+    "k": "ask.4",
+    "bn": "ফোন আর পিসি, দুটোতেই চলবে?",
+    "en": "Does it work on both phone and PC?"
+   },
+   {
+    "k": "ask.4b",
+    "bn": "চলবে। দুই জায়গায় একই অ্যাকাউন্টে লগইন করলেই হবে।",
+    "en": "Yes. Sign in with the same account on both."
+   },
+   {
+    "k": "ask.5",
+    "bn": "নিজে থেকে আবার টাকা কাটবে?",
+    "en": "Does it renew by itself?"
+   },
+   {
+    "k": "ask.5b",
+    "bn": "কখনো না। মেয়াদ শেষ হলে প্রিমিয়াম বন্ধ হবে, ইচ্ছা হলে আবার নেবেন।",
+    "en": "Never. When the days are over, Premium simply stops until you buy again."
+   },
+   {
+    "k": "foot",
+    "bn": "নূরের পাশে থাকার জন্য অনেক দোয়া রইল।",
+    "en": "Thank you for standing by Noor."
+   }
+  ]
+ }
+]
