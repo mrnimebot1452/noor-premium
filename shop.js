@@ -27,7 +27,10 @@
   function write() {
     root.lang = en ? 'en' : 'bn';
     const own = shop?.texts ?? {};
-    for (const w of words) w.e.textContent = String(own[w.k]?.[en ? 1 : 0] || (en ? w.en : w.bn));
+    for (const w of words) {
+      const t = String(own[w.k]?.[en ? 1 : 0] || (en ? w.en : w.bn));
+      if (w.e.textContent !== t) w.e.textContent = t; // a heading that is just moving in is left alone
+    }
     document.title = say('নূর প্রিমিয়াম', 'Noor Premium');
     $('lang').textContent = say('English', 'বাংলা');
     $('lang').lang = en ? 'bn' : 'en';
