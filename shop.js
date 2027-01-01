@@ -8,7 +8,9 @@
   const keep = (k, v) => { try { v === undefined ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} };
   const kept = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
 
-  let en = false, shop = null, failed = false, busy = false, timer = 0, looks = 0;
+  // the page under en/ is in English for good; its button leads to the one in Bangla
+  const to = $('lang').dataset.to, title = document.querySelector('title'), bnTitle = title.textContent;
+  let en = !!to, shop = null, failed = false, busy = false, timer = 0, looks = 0;
   // what this visitor is doing; it survives a closed page
   let me = Object.assign({step: 0, days: 0, price: 0, method: '', number: '', trx: '', sender: '', code: '', used: false}, kept('noor-buy'));
   const save = () => keep('noor-buy', me);
@@ -31,7 +33,7 @@
       const t = String(own[w.k]?.[en ? 1 : 0] || (en ? w.en : w.bn));
       if (w.e.textContent !== t) w.e.textContent = t; // a heading that is just moving in is left alone
     }
-    document.title = say('নূর প্রিমিয়াম', 'Noor Premium');
+    document.title = say(bnTitle, title.dataset.en);
     $('lang').textContent = say('English', 'বাংলা');
     $('lang').lang = en ? 'bn' : 'en';
     const n = shop?.notice, text = n?.on ? String((en ? n.en : n.bn) || n.bn || n.en || '') : '';
@@ -276,7 +278,7 @@ const less = Math.round(daily(l[0]) * p.days - p.price); // against the shortest
     $(b).textContent = say('কপি হয়েছে', 'Copied');
     setTimeout(() => $(b).textContent = say('কপি', 'Copy'), 1800);
   };
-  $('lang').onclick = () => { en = !en; keep('noor-lang', en ? 'en' : 'bn'); draw(); };
+  $('lang').onclick = () => { if (to) return location.assign(to); en = !en; keep('noor-lang', en ? 'en' : 'bn'); draw(); };
 
   // the "Desktop site" switch of a phone browser: a wide page on a small screen
   const far = () => root.classList.toggle('far', matchMedia('(pointer: coarse)').matches && innerWidth > 860 && Math.min(screen.width, screen.height) < 600);
@@ -291,7 +293,7 @@ const less = Math.round(daily(l[0]) * p.days - p.price); // against the shortest
     } catch { failed = true; }
     draw();
   }
-  en = (new URLSearchParams(location.search).get('lang') ?? kept('noor-lang')) === 'en';
+  if (!to) en = (new URLSearchParams(location.search).get('lang') ?? kept('noor-lang')) === 'en';
   { // the texts of the last visit first, so that the page does not change under the reader
     const old = kept('noor-shop');
     if (old) { shop = {...old, plans: [], methods: []}; write(); shop = null; }
