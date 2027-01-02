@@ -15,8 +15,8 @@
    },
    {
     "k": "top.title",
-    "bn": "নূরকে সাজান নিজের মতো",
-    "en": "Make Noor your own"
+    "bn": "নূরঘর সাজান নিজের মতো",
+    "en": "Make NoorGhor your own"
    },
    {
     "k": "top.say",
@@ -146,8 +146,8 @@
    },
    {
     "k": "use.1",
-    "bn": "নূর অ্যাপ খুলে “প্রিমিয়াম” পাতায় যান।",
-    "en": "Open the Noor app and go to Premium."
+    "bn": "নূরঘর অ্যাপ খুলে “প্রিমিয়াম” পাতায় যান।",
+    "en": "Open the NoorGhor app and go to Premium."
    },
    {
     "k": "use.2",
@@ -196,6 +196,16 @@
     "en": "It stands beside your name in the community, with a golden ring around your picture."
    },
    {
+    "k": "gift.4",
+    "bn": "হোমের জন্য প্রায় পঞ্চাশটা জীবন্ত দৃশ্য",
+    "en": "Around fifty living scenes for Home"
+   },
+   {
+    "k": "gift.4b",
+    "bn": "নিজে নিজে নড়ে, আর সময়ের সাথে বদলায়: দিন, সন্ধ্যা, রাত।",
+    "en": "They move, and they change with the hour: day, sunset and night."
+   },
+   {
     "k": "gift.2",
     "bn": "আরও এগারোটা থিম",
     "en": "Eleven more themes"
@@ -214,16 +224,6 @@
     "k": "gift.3b",
     "bn": "লণ্ঠন, কাবা, সবুজ গম্বুজ, আরও আছে।",
     "en": "Lantern, Kaaba, green dome and more."
-   },
-   {
-    "k": "gift.4",
-    "bn": "হোমের সব আকাশ",
-    "en": "Every sky on Home"
-   },
-   {
-    "k": "gift.4b",
-    "bn": "সময় আর ঋতুর সাথে নিজেই বদলায়।",
-    "en": "They change with the hour and the season."
    },
    {
     "k": "gift.5",
@@ -364,7 +364,7 @@
    },
    {
     "k": "foot",
-    "bn": "নূরের পাশে থাকার জন্য অনেক দোয়া রইল।",
+    "bn": "নূরঘরের পাশে থাকার জন্য অনেক দোয়া রইল।",
     "en": "Thank you for standing by Noor."
    }
   ]

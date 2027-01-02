@@ -82,7 +82,7 @@
     if (l.length && !l.some(p => p.days === me.days)) me.days = (best ?? l[0]).days;
     const open = shop?.open && l.length && shop.methods.length;
     $('plans').replaceChildren(...(open ? l : []).map(p => {
-      const on = p.days === me.days, b = make('button', undefined, 'plan');
+      const on = p.days === me.days, b = make('button', undefined, 'plan lit');
       b.type = 'button';
       b.setAttribute('role', 'radio');
       b.setAttribute('aria-checked', on);
@@ -93,6 +93,14 @@ const less = Math.round(daily(l[0]) * p.days - p.price); // against the shortest
       b.append(make('span', less > 0 ? say(`${taka(less)} কম লাগে`, `You save ${taka(less)}`) : '', 'm'));
       b.onclick = () => { me.days = p.days; save(); draw(); $('plans').querySelector('[aria-checked=true]').focus(); };
       return b;
+    }));
+    // a hanging lamp over each plan, in its place whatever is chosen below
+    if ($('pends').children.length !== $('plans').children.length) $('pends').replaceChildren(...[...$('plans').children].map(() => {
+      const d = make('div', undefined, 'pend lit'), s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+      u.setAttribute('href', '#pend');
+      s.append(u);
+      d.append(make('i', undefined, 'beam'), make('i', undefined, 'halo'), s);
+      return d;
     }));
     const p = l.find(p => p.days === me.days);
     $('toPay').hidden = !open;
